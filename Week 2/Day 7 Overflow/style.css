@@ -1,0 +1,48 @@
+
+.container{
+    width: 500px;
+    height: 200px;
+    border: 2px solid gray;
+    /* overflow: visible; */
+    /* overflow: hidden; */
+    /* overflow: scroll; */
+    /* overflow: auto; */
+    overflow: clip;
+    overflow-clip-margin: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    opacity: 0.4;
+} */

@@ -1,0 +1,55 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#d9d9d9;
+}
+
+.container{
+    position:relative;
+    width:200px;
+    height:200px;
+}
+
+/* background circle */
+
+.circle{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    background:rgba(255,105,150,0.15);
+    position:absolute;
+}
+
+/* rotating slice */
+
+.slice{
+    width:200px;
+    height:200px;
+    background:#ff4f87;
+    clip-path: polygon(50% 50%, 100% 0, 100% 100%);
+    border-radius:50%;
+    position:absolute;
+    animation: rotate 2s linear infinite;
+}
+
+/* animation */
+
+@keyframes rotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+.box{
+  width:200px;
+  height:200px;
+  background:red;
+  clip-path: polygon( 50% 50%, 100% 0, 100% 100%);
+}
+
+
+

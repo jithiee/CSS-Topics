@@ -1,0 +1,32 @@
+body{
+    margin: 40%;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color:blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+
+   animation-name: spin;
+   animation-duration: 3s;
+   animation-timing-function: ease;
+   animation-delay: 0.2ms;
+   animation-direction: reverse;
+   animation-iteration-count: infinite;
+
+}
+
+@keyframes  spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+        background-color: green;
+        border-radius: 100%;
+    }
+}

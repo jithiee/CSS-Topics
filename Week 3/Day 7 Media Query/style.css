@@ -1,0 +1,25 @@
+/* laptop  */
+@media (max-width : 1024px){
+    .container{
+      background-color: blue;
+      padding: 10px;
+    }
+}
+
+/* tablet  */
+@media (max-width: 768px){
+    .container{
+        background-color: green;
+         padding: 10px;
+    }
+}
+
+/* mobile  */
+@media (max-width: 600px){
+    .container{
+        background-color: red;
+        padding: 10px;
+    }
+    
+
+}

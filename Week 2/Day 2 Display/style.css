@@ -1,0 +1,26 @@
+.div{
+    background-color: red;
+    display: block;
+    width: 100px;
+    height: 100px;
+}
+#box{
+ background-color: blueviolet;
+}
+.div2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    visibility: hidden;
+
+}
+.span{
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    background-color: green ;
+    
+}
+
+
+

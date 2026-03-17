@@ -1,0 +1,52 @@
+/* External CSS */
+
+*{
+   margin: 0;
+}
+
+
+h1{
+    color:white;
+    background-color: blueviolet;
+
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+#text{
+    color: blueviolet;
+    background-color: black;
+    /* margin: 50px;  */
+    /* margin-top: 100px; */
+    /* margin-left: 100px; */
+}
+
+.para{
+    background-color: brown;
+    color: white;
+ 
+}
+
+h2,h3,h4{
+    color:fuchsia;
+    background-color: rgb(19, 6, 16);
+    margin: 20px;
+}
+
+.live{
+   color: coral; 
+   background-color: rgb(71, 38, 38);
+}
+
+
+.liveone,.livetwo,.livethree{
+    color: blue;
+}
+
+
+
+
+
+

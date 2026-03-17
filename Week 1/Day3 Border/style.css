@@ -1,0 +1,57 @@
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(159, 159, 251);
+    
+    /* border-width: 2px; */
+    /* border-width: thick; */
+    /* border-width: medium; */
+    /* border-width: 2px; */
+
+    /* border-style: solid; */
+    /* border-style: dotted; */
+    /* border-style: dashed; */
+    /* border-style: double; */
+    /* border-style: solid;
+    border-color: crimson; */
+
+    
+    /* border-radius: 100%; */
+    
+    /* border: 2px solid red; */
+    
+    border-top: 3px solid red;
+    border-right: 3px solid yellow;
+    border-bottom: 3px solid blue;
+    border-left: 3px solid green;
+    
+    /* outline: 2px dotted black; */
+    
+     /* border-top-left-radius: 30px;
+     border-top-right-radius: 30px;
+     border-bottom-right-radius: 30px;
+     border-bottom-left-radius: 30px; */
+
+     border-radius: 50px 0px;
+
+     box-shadow: 3px 3px 8px rgb(112, 104, 104);
+
+
+}
+
+
+button{
+    /* padding: 20px; */
+    /* padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px; */
+
+    
+}
+
+
+
+
+

@@ -1,0 +1,38 @@
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+
+
+   animation-name: movebox;
+   animation-duration: 3s;
+   animation-timing-function: ease;
+   animation-delay: 0.2ms;
+   animation-direction: normal;
+
+}
+
+@keyframes movebox{
+    0%{
+        left: 0px;
+    }
+    50%{
+        left: 100px;
+        border-radius: 50%;
+        transform: rotate(180deg);
+    }
+    75%{
+        transform: scale(2);
+    }
+    100%{
+        left: 200px;
+        border-radius: 100%;
+        transform: rotate(360deg);
+    }
+}

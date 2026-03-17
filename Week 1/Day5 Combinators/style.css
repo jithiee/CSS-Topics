@@ -1,0 +1,34 @@
+/* combinator with Element selector  */
+
+/* Descendant combinator  (space) */
+
+/* div p{
+    color: red;
+} */
+
+
+/* Child combinator (>) */
+
+/* div > p {
+    background-color: rgb(193, 193, 242);
+} */
+
+
+/* General sibiling combinator ( ~  tilde ) */
+
+/* div ~ p{
+    color: red;
+} */
+
+/* Adjacent sibiling  combinator (+)*/
+/* div + p {
+    color: rgb(223, 25, 25);
+} */
+
+
+/* combinator with class selector  */
+
+
+
+
+

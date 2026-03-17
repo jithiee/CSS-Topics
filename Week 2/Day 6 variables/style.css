@@ -1,0 +1,51 @@
+:root{
+    --main-bg-color:green;
+    --color: white;
+    --font-size : 25px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+}
+
+.box1{
+    background-color: var(--main-bg-color);
+    color: var(--color);
+    font-size: var(--font-size);
+}
+.box2{
+    background-color: var(--main-bg-color);
+    color: var(--color);
+    font-size: var(--font-size);
+}
+.box3{
+    background-color: var(--main-bg-color);
+    color: var(--color);
+    font-size: var(--font-size);
+}
+.box4{
+    background-color:  var(--main-bg-color);
+    color: var(--color);
+    font-size: var(--font-size);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
